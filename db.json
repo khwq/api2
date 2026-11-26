@@ -1,0 +1,80 @@
+{
+  "apis": [
+    {
+      "appName": "xZex-Aimbot",
+      "apiKey": "c146b59873e5e6005969518c",
+      "ownerId": "1331842433214058596",
+      "status": "active",
+      "createdAt": "2025-06-19T11:55:20.769Z"
+    },
+    {
+      "appName": "kutom",
+      "apiKey": "a9afd2d4ca8a41bd1d528e16",
+      "ownerId": "949228789538373642",
+      "status": "active",
+      "createdAt": "2025-09-23T05:43:33.207Z"
+    },
+    {
+      "appName": "test",
+      "apiKey": "1eab73d459fdda18a576ab65",
+      "ownerId": "949228789538373642",
+      "status": "active",
+      "createdAt": "2025-09-23T10:05:54.478Z"
+    }
+  ],
+  "keys": [
+    {
+      "key": "WAVE-DA68-16CA-2794-67E0",
+      "api": "a9afd2d4ca8a41bd1d528e16",
+      "status": "active",
+      "durationInDays": 1,
+      "hwid": "78b986f79b5973df810de124175cba4c1db62193f0faa83d2b8e6aeb850d27a8",
+      "firstLoginAt": "2025-09-23T11:12:35.831Z",
+      "expiresAt": "2025-09-24T11:12:35.831Z",
+      "createdAt": "2025-09-23T11:12:25.385Z"
+    },
+    {
+      "key": "319C-1843-0CC0-CAF1",
+      "api": "1eab73d459fdda18a576ab65",
+      "status": "active",
+      "durationInDays": 2,
+      "hwid": "4c6be390e155d10a4ea463c422f18756aae75f2b934fc93fcd2e3fe8ba9f8029",
+      "firstLoginAt": "2025-09-23T11:22:22.892Z",
+      "expiresAt": "2025-09-25T11:22:22.892Z",
+      "createdAt": "2025-09-23T11:22:15.852Z"
+    },
+    {
+      "key": "DF25-BCA4-44A0-8115",
+      "api": "1eab73d459fdda18a576ab65",
+      "status": "active",
+      "durationInDays": 1,
+      "hwid": "4c6be390e155d10a4ea463c422f18756aae75f2b934fc93fcd2e3fe8ba9f8029",
+      "firstLoginAt": "2025-09-23T18:47:31.946Z",
+      "expiresAt": "2025-09-24T18:47:31.946Z",
+      "createdAt": "2025-09-23T17:13:09.437Z"
+    },
+    {
+      "key": "9806-C882-D020-5A29",
+      "api": "1eab73d459fdda18a576ab65",
+      "status": "active",
+      "durationInDays": 50,
+      "hwid": "4c6be390e155d10a4ea463c422f18756aae75f2b934fc93fcd2e3fe8ba9f8029",
+      "firstLoginAt": "2025-09-25T11:56:47.654Z",
+      "expiresAt": "2025-11-14T11:56:47.654Z",
+      "createdAt": "2025-09-25T11:56:40.020Z"
+    },
+    {
+      "key": "WAVE-551B-B8CF-E543-8E0B",
+      "api": "1eab73d459fdda18a576ab65",
+      "status": "active",
+      "durationInDays": 10,
+      "hwid": null,
+      "firstLoginAt": null,
+      "expiresAt": null,
+      "createdAt": "2025-09-26T18:18:38.088Z"
+    }
+  ],
+  "supportUsers": [
+    "1007881866621235220"
+  ]
+}
